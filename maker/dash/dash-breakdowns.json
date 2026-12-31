@@ -1,0 +1,101 @@
+{
+ "seed": 3,
+ "hook": "Same machine. Broke *4 times* this month. Nobody wrote down why.",
+ "size": 96,
+ "ask": "Build a dashboard that logs every breakdown and tells me which machine to fix properly first.",
+ "title": "Fix this first",
+ "date": "Maintenance, this month",
+ "note": "Example data",
+ "btn": "Write the job cards",
+ "done": "4 job cards ready",
+ "focus": [
+  540,
+  640
+ ],
+ "end": "Claude built this.\n*The prompt’s in the caption.*",
+ "endsub": "I’m an engineer. This is the one I’d want.",
+ "cards": [
+  {
+   "k": "num",
+   "h": "Hours lost to Press 3",
+   "n": 19,
+   "s": "of 31 this month",
+   "x": "1/6",
+   "y": "2/4",
+   "g": 1
+  },
+  {
+   "k": "num",
+   "h": "Breakdowns",
+   "n": 9,
+   "s": "4 on Press 3",
+   "x": "6/9",
+   "y": "2/4",
+   "z": 92
+  },
+  {
+   "k": "bars",
+   "h": "Breakdowns by machine",
+   "v": [
+    1,
+    2,
+    4,
+    1,
+    1
+   ],
+   "l": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "Saw"
+   ],
+   "x": "9/13",
+   "y": "2/5"
+  },
+  {
+   "k": "list",
+   "h": "What keeps failing on Press 3",
+   "rows": [
+    [
+     "Hydraulic seal",
+     "7 hrs",
+     "No plan",
+     "Job ready"
+    ],
+    [
+     "Limit switch",
+     "5 hrs",
+     "No plan",
+     "Job ready"
+    ],
+    [
+     "Hydraulic seal",
+     "4 hrs",
+     "No plan",
+     "Job ready"
+    ],
+    [
+     "Loose connection",
+     "3 hrs",
+     "No plan",
+     "Job ready"
+    ]
+   ],
+   "x": "1/9",
+   "y": "4/8"
+  },
+  {
+   "k": "do",
+   "h": "Do this next",
+   "t": "The seal failed twice. Find out why before you change it again.",
+   "b": "Write the job cards",
+   "x": "9/13",
+   "y": "5/8"
+  }
+ ],
+ "mid": [
+  "It finds the machine *costing you most.*",
+  "Then it writes *the job cards.*"
+ ]
+}

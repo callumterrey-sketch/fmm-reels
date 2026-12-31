@@ -1,0 +1,104 @@
+{
+ "seed": 2,
+ "hook": "2 no-shows a day costs a salon *£2,160* a month.",
+ "size": 112,
+ "ask": "Build a dashboard for my salon that spots who might not turn up, and writes each one a reminder.",
+ "title": "Tomorrow’s chairs",
+ "date": "4 bookings to check",
+ "note": "Example data. £45 a cut, 2 a day, 24 days",
+ "btn": "Write the reminders",
+ "done": "4 reminders ready",
+ "focus": [
+  540,
+  640
+ ],
+ "end": "Claude built this.\n*The prompt’s in the caption.*",
+ "endsub": "Works for anyone who takes bookings.",
+ "cards": [
+  {
+   "k": "num",
+   "h": "At risk tomorrow",
+   "n": 180,
+   "p": "£",
+   "s": "4 bookings at £45",
+   "x": "1/6",
+   "y": "2/4",
+   "g": 1
+  },
+  {
+   "k": "num",
+   "h": "Booked in",
+   "n": 14,
+   "s": "of 16 slots",
+   "x": "6/9",
+   "y": "2/4",
+   "z": 92
+  },
+  {
+   "k": "bars",
+   "h": "No-shows by day",
+   "v": [
+    2,
+    1,
+    2,
+    3,
+    6,
+    4
+   ],
+   "l": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+   ],
+   "x": "9/13",
+   "y": "2/5"
+  },
+  {
+   "k": "list",
+   "h": "Who might not turn up",
+   "rows": [
+    [
+     "Jordan",
+     "9:30",
+     "Missed 2",
+     "Text ready"
+    ],
+    [
+     "Priya",
+     "11:00",
+     "First visit",
+     "Text ready"
+    ],
+    [
+     "Sam",
+     "1:15",
+     "Missed 1",
+     "Text ready"
+    ],
+    [
+     "Alex",
+     "4:45",
+     "Missed 3",
+     "Text ready"
+    ]
+   ],
+   "x": "1/9",
+   "y": "4/8"
+  },
+  {
+   "k": "do",
+   "h": "Do this next",
+   "t": "Fridays are worst. Take a £10 deposit.",
+   "b": "Write the reminders",
+   "x": "9/13",
+   "y": "5/8"
+  }
+ ],
+ "mid": [
+  "It spots who *might not turn up.*",
+  "Then it writes *each reminder.*"
+ ]
+}

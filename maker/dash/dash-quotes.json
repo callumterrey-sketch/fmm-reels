@@ -1,0 +1,109 @@
+{
+ "seed": 1,
+ "hook": "5 quotes sent. No reply. *£8,400* just sitting there.",
+ "size": 108,
+ "ask": "Build a dashboard for my plumbing business that shows every quote nobody answered, and writes the follow-up.",
+ "title": "Quotes to chase",
+ "date": "Friday morning",
+ "note": "Example data",
+ "btn": "Write the follow-ups",
+ "done": "5 messages ready",
+ "focus": [
+  540,
+  640
+ ],
+ "end": "Claude built this.\n*The prompt’s in the caption.*",
+ "endsub": "Works for any trade that sends quotes.",
+ "cards": [
+  {
+   "k": "num",
+   "h": "Waiting on a reply",
+   "n": 8400,
+   "p": "£",
+   "s": "5 quotes",
+   "x": "1/6",
+   "y": "2/4",
+   "g": 1
+  },
+  {
+   "k": "num",
+   "h": "Won this month",
+   "n": 6150,
+   "p": "£",
+   "s": "4 jobs",
+   "x": "6/9",
+   "y": "2/4",
+   "z": 84
+  },
+  {
+   "k": "bars",
+   "h": "Days since you sent it",
+   "v": [
+    3,
+    5,
+    6,
+    9,
+    14
+   ],
+   "l": [
+    "Shah",
+    "Reid",
+    "Bell",
+    "Kerr",
+    "Lowe"
+   ],
+   "x": "9/13",
+   "y": "2/5"
+  },
+  {
+   "k": "list",
+   "h": "No reply yet",
+   "rows": [
+    [
+     "Bathroom refit",
+     "£2,400",
+     "Quiet",
+     "Text ready"
+    ],
+    [
+     "New boiler",
+     "£2,100",
+     "Quiet",
+     "Text ready"
+    ],
+    [
+     "Kitchen pipework",
+     "£1,850",
+     "Quiet",
+     "Text ready"
+    ],
+    [
+     "Wet room",
+     "£1,070",
+     "Quiet",
+     "Text ready"
+    ],
+    [
+     "Outside tap, radiators",
+     "£980",
+     "Quiet",
+     "Text ready"
+    ]
+   ],
+   "x": "1/9",
+   "y": "4/8"
+  },
+  {
+   "k": "do",
+   "h": "Do this next",
+   "t": "Chase the bathroom refit first. It’s the biggest.",
+   "b": "Write the follow-ups",
+   "x": "9/13",
+   "y": "5/8"
+  }
+ ],
+ "mid": [
+  "It finds the *money you’re owed.*",
+  "Then it writes *every follow-up.*"
+ ]
+}

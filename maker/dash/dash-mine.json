@@ -1,0 +1,96 @@
+{
+ "seed": 4,
+ "hook": "My AI business has made *£0.* This page shows me why.",
+ "size": 104,
+ "ask": "Build one page that shows my whole business, and tells me the one thing stopping the first sale.",
+ "title": "One Person Wealth",
+ "date": "My real numbers, last 7 days",
+ "note": "Real numbers, 31 December 2026",
+ "btn": "Tell me what to fix",
+ "done": "Put the link in your bio",
+ "focus": [
+  540,
+  640
+ ],
+ "end": "Claude built this.\n*The prompt’s in the caption.*",
+ "endsub": "Follow to see when £0 changes.",
+ "cards": [
+  {
+   "k": "num",
+   "h": "People watching",
+   "n": 26481,
+   "s": "Instagram and YouTube views",
+   "x": "1/6",
+   "y": "2/4"
+  },
+  {
+   "k": "num",
+   "h": "Link taps",
+   "n": 0,
+   "s": "It stops here",
+   "x": "6/9",
+   "y": "2/4",
+   "g": 1
+  },
+  {
+   "k": "bars",
+   "h": "Best reels, views",
+   "v": [
+    3278,
+    863,
+    130
+   ],
+   "l": [
+    "3 planes",
+    "Storm",
+    "Flak clip"
+   ],
+   "x": "9/13",
+   "y": "2/5"
+  },
+  {
+   "k": "list",
+   "h": "Where people drop off",
+   "rows": [
+    [
+     "Watch a reel",
+     "26,481",
+     "Working",
+     "Working"
+    ],
+    [
+     "Tap the link",
+     "0",
+     "Stuck",
+     "Fix this first"
+    ],
+    [
+     "Visit the shop",
+     "0",
+     "Waiting",
+     "Waiting"
+    ],
+    [
+     "Buy something",
+     "0",
+     "Waiting",
+     "Waiting"
+    ]
+   ],
+   "x": "1/9",
+   "y": "4/8"
+  },
+  {
+   "k": "do",
+   "h": "Do this next",
+   "t": "26,481 views and nobody has seen the shop.",
+   "b": "Tell me what to fix",
+   "x": "9/13",
+   "y": "5/8"
+  }
+ ],
+ "mid": [
+  "It shows *where people stop.*",
+  "Then it tells me *what to fix.*"
+ ]
+}
