@@ -1,0 +1,134 @@
+{
+ "kind": "board",
+ "seed": 3,
+ "D": 12.4,
+ "hits": [
+  [
+   3.4,
+   0.9
+  ],
+  [
+   6.3,
+   1
+  ],
+  [
+   7.8,
+   0.7
+  ],
+  [
+   10.25,
+   0.6
+  ]
+ ],
+ "flaps": [
+  [
+   -0.9,
+   0.42,
+   7
+  ],
+  [
+   6.3,
+   0.13,
+   7
+  ]
+ ],
+ "tx": [
+  {
+   "s": "You hired a genius for £20 a month. *Its timesheet:*",
+   "a": 0,
+   "b": 6.1,
+   "z": 100,
+   "y": 150
+  },
+  {
+   "s": "Put it on *the evening shift.*",
+   "a": 6.4,
+   "b": 10.1,
+   "z": 124,
+   "y": 170
+  },
+  {
+   "s": "It’s in the AI Business Kit. *Link in my bio.*",
+   "p": "$39. Made for evenings after work.",
+   "a": 10.25,
+   "z": 104,
+   "y": 150
+  }
+ ],
+ "h": [
+  "YOUR AI’S WEEK",
+  "YOUR AI, TONIGHT"
+ ],
+ "h2": [
+  "",
+  ""
+ ],
+ "f": [
+  "Worked 11 minutes. *Paid for 7 days.*",
+  "One evening. *One plan.*"
+ ],
+ "a": [
+  [
+   "MON",
+   "Pasta recipe"
+  ],
+  [
+   "TUE",
+   "Nothing",
+   1
+  ],
+  [
+   "WED",
+   "Reworded an email"
+  ],
+  [
+   "THU",
+   "Nothing",
+   1
+  ],
+  [
+   "FRI",
+   "Named a cat"
+  ],
+  [
+   "SAT",
+   "Nothing",
+   1
+  ],
+  [
+   "SUN",
+   "Lost an argument"
+  ]
+ ],
+ "b": [
+  [
+   "7:00",
+   "What have I solved?"
+  ],
+  [
+   "7:15",
+   "Who’d pay for it?"
+  ],
+  [
+   "7:30",
+   "What could I sell?"
+  ],
+  [
+   "7:45",
+   "What do I charge?"
+  ],
+  [
+   "8:00",
+   "Write the first post"
+  ],
+  [
+   "8:15",
+   "Who do I ask first?"
+  ],
+  [
+   "8:30",
+   "Tomorrow’s job",
+   1
+  ]
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "kind": "receipt",
+ "seed": 1,
+ "D": 12.6,
+ "hits": [
+  [
+   6.2,
+   1
+  ],
+  [
+   7.1,
+   0.5
+  ],
+  [
+   10.35,
+   0.6
+  ]
+ ],
+ "ticks": [
+  0,
+  5.2,
+  0.14
+ ],
+ "tx": [
+  {
+   "s": "You paid £240 for AI last year. *Here’s your receipt.*",
+   "a": 0,
+   "b": 5.95,
+   "z": 108,
+   "y": 150
+  },
+  {
+   "s": "Same £20. *Better questions.*",
+   "a": 7.5,
+   "b": 10.2,
+   "z": 124,
+   "y": 170
+  },
+  {
+   "s": "It’s in the AI Business Kit. *Link in my bio.*",
+   "p": "$39. Made for evenings after work.",
+   "a": 10.35,
+   "z": 104,
+   "y": 150
+  }
+ ],
+ "a": {
+  "t": "YOUR AI, 2026",
+  "s": "example customer copy",
+  "l": [
+   [
+    "12 months at £20",
+    "£240.00"
+   ],
+   "-",
+   [
+    "Recipes",
+    "x94"
+   ],
+   [
+    "Emails to your boss",
+    "x61"
+   ],
+   [
+    "Settling arguments",
+    "x33"
+   ],
+   [
+    "Naming a pet",
+    "x9"
+   ],
+   [
+    "Business ideas",
+    "x0"
+   ],
+   "-",
+   [
+    "IT MADE YOU",
+    "",
+    "t"
+   ],
+   [
+    " ",
+    " "
+   ],
+   [
+    " ",
+    " "
+   ],
+   [
+    " ",
+    " "
+   ]
+  ]
+ },
+ "b": {
+  "t": "YOUR AI, 2027",
+  "s": "same price",
+  "l": [
+   "-",
+   [
+    "Problem you’ve solved",
+    "1"
+   ],
+   [
+    "Person who’d pay",
+    "1"
+   ],
+   [
+    "Small product",
+    "1"
+   ],
+   [
+    "First post",
+    "1"
+   ],
+   [
+    "Job a night",
+    "1"
+   ],
+   "-",
+   [
+    "PLAN",
+    "DONE",
+    "t"
+   ]
+  ]
+ }
+}
