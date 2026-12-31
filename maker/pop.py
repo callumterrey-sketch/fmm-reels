@@ -31,10 +31,10 @@ mode,names=sys.argv[1],sys.argv[2:]
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path=EX,args=['--allow-file-access-from-files']);g=b.new_page(viewport={'width':1080,'height':1920});g.on('pageerror',lambda e:print('ERR',e));g.goto('file://'+H+'/pop.html');g.evaluate('Promise.all(["800 50px A","500 40px M","700 40px M"].map(f=>document.fonts.load(f)))')
     for n in names:
-        s=json.load(open(f'pop/{n}.json'));g.evaluate('s=>load(s)',s);D=s['D']
+        s=json.load(open(f'pop/{n}.json'));g.evaluate('s=>load(s)',s);g.wait_for_timeout(600);D=s['D']
         if mode=='look':
             fs=[]
-            for t in (0,1.5,3.2,5,6.4,7,8.2,9.6,D-.3): g.evaluate('t=>go(t)',t);f=f'/tmp/q{len(fs)}.png';g.screenshot(path=f);fs.append(f)
+            for t in (0,1,2.2,4,6,7.1,8.2,10,D-.3): g.evaluate('t=>go(t)',t);f=f'/tmp/q{len(fs)}.png';g.screenshot(path=f);fs.append(f)
             subprocess.run(['montage',*fs,'-resize','250x','-tile','9x1','-geometry','+4+0',f'out/{n}.jpg'],check=True);continue
         sound(s,f'/tmp/{n}.wav');t=f'out/{n}.tmp.mp4'
         e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-i',f'/tmp/{n}.wav','-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',t],stdin=subprocess.PIPE)

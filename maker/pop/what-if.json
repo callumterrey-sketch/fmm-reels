@@ -1,0 +1,106 @@
+{
+ "kind": "phone",
+ "seed": 1,
+ "D": 13.2,
+ "day": "What if",
+ "clock": "07:15",
+ "tag": "Imagined",
+ "tag2": "For real, today",
+ "zero": 6.9,
+ "hits": [
+  [
+   6.9,
+   1
+  ],
+  [
+   7.4,
+   0.5
+  ],
+  [
+   10.9,
+   0.6
+  ]
+ ],
+ "pings": [
+  0,
+  0.8,
+  1.6,
+  2.5,
+  3.5,
+  4.6,
+  7.4
+ ],
+ "tx": [
+  {
+   "s": "What if you figured out how to *make AI work for you?*",
+   "a": 0,
+   "b": 6.8,
+   "z": 108,
+   "y": 140
+  },
+  {
+   "s": "I’m at £0. *I’m building it anyway.*",
+   "a": 7.1,
+   "b": 10.8,
+   "z": 118,
+   "y": 160
+  },
+  {
+   "s": "Start with me. *Link in my bio.*",
+   "p": "The AI Business Kit, $39. No income promised.",
+   "a": 10.95,
+   "z": 118,
+   "y": 150
+  }
+ ],
+ "n": [
+  [
+   "Night shift meal plan",
+   "m",
+   -1,
+   "New sale",
+   9
+  ],
+  [
+   "4-week gym plan",
+   "m",
+   0.8,
+   "New sale",
+   19
+  ],
+  [
+   "4-week gym plan",
+   "m",
+   1.6,
+   "New sale",
+   19
+  ],
+  [
+   "Night shift meal plan",
+   "m",
+   2.5,
+   "New sale",
+   9
+  ],
+  [
+   "Both plans",
+   "m",
+   3.5,
+   "New sale",
+   25
+  ],
+  [
+   "4-week gym plan",
+   "m",
+   4.6,
+   "New sale",
+   19
+  ],
+  [
+   "Tonight’s job: ask 5 people if they’d want it.",
+   "g",
+   7.4,
+   "Your AI, now"
+  ]
+ ]
+}
