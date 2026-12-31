@@ -1,0 +1,17 @@
+{
+ "i": 6,
+ "h": "At £3, you need *ten times the buyers* you’d need at £30.",
+ "c": [
+  "What does this problem cost them?",
+  "About £35 a month in charges.",
+  "What do similar ones sell for?",
+  "£9 to £19."
+ ],
+ "t": "Your price",
+ "l": [
+  "*£12*",
+  "Reason: written down",
+  "Don’t touch it for *30 days*"
+ ],
+ "real": false
+}

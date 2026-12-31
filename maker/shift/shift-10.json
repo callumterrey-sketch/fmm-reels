@@ -1,0 +1,17 @@
+{
+ "i": 10,
+ "h": "No sales? *It might not be the product.*",
+ "c": [
+  "How many people opened your shop?",
+  "40.",
+  "How many bought?",
+  "None. Should I give up?"
+ ],
+ "t": "This week’s job",
+ "l": [
+  "40 visits is too few to judge",
+  "Leave the product alone",
+  "Get *60 more people* there"
+ ],
+ "real": false
+}

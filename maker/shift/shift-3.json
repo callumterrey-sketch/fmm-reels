@@ -1,0 +1,17 @@
+{
+ "i": 3,
+ "h": "“Sounds great!” *means no.*",
+ "c": [
+  "What did your five people say?",
+  "“Sounds great mate, good luck!”",
+  "That’s polite. Has anyone paid for help with it?",
+  "One has. She bought a budget planner."
+ ],
+ "t": "Five answers, sorted",
+ "l": [
+  "*1* strong, *2* warm, *2* polite",
+  "Only the strong ones count",
+  "Next: *make it smaller*"
+ ],
+ "real": false
+}

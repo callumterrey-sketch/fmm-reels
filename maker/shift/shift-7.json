@@ -1,0 +1,16 @@
+{
+ "i": 7,
+ "h": "Your page gets one line. *Then they leave.*",
+ "c": [
+  "What would they say out loud?",
+  "“Where’s it all gone?”",
+  "And once it’s fixed?",
+  "They know what’s left until payday."
+ ],
+ "t": "Your first line",
+ "l": [
+  "“Where’s it all gone?”",
+  "*Know what’s left until payday.*"
+ ],
+ "real": false
+}

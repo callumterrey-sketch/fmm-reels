@@ -1,0 +1,17 @@
+{
+ "i": 4,
+ "h": "Your idea’s too big. *That’s why it isn’t finished.*",
+ "c": [
+  "What are you making?",
+  "A full course on sorting your money out.",
+  "What could they do by Sunday?",
+  "Split their pay across two cards."
+ ],
+ "t": "Your product",
+ "l": [
+  "One page. Four steps.",
+  "Three evenings to make",
+  "Left out: *everything else*"
+ ],
+ "real": false
+}

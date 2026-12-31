@@ -1,0 +1,16 @@
+{
+ "i": 5,
+ "h": "People can tell *AI wrote it.*",
+ "c": [
+  "Before I write anything, where did you go wrong first?",
+  "Left the bill money in my normal account.",
+  "What did that cost you?",
+  "£35 in charges. Twice."
+ ],
+ "t": "Now it sounds like you",
+ "l": [
+  "“Move the bill money the day you’re paid.",
+  "I didn’t. It cost me £35. *Twice.*”"
+ ],
+ "real": false
+}

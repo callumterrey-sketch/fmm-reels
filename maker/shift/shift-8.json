@@ -1,0 +1,17 @@
+{
+ "i": 8,
+ "h": "Nothing to post? *Today gave you three.*",
+ "c": [
+  "What went wrong today?",
+  "Bought lunch again. Third time this week.",
+  "What did you do about it?",
+  "Moved £20 to the bills card."
+ ],
+ "t": "Your next three posts",
+ "l": [
+  "1. “I bought lunch three times. Again.”",
+  "2. The £20 trick, shown",
+  "3. What two cards look like"
+ ],
+ "real": false
+}
