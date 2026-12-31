@@ -1,0 +1,53 @@
+{
+ "caption": "Selling a $39 product on Gumroad through your own link:\n\n10% + 50c to Gumroad\n2.9% + 30c for the card\nYou keep $33.17, before tax\n\nWork out your price before you make the thing. Save this.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "You sell something",
+    "*for $39"
+   ],
+   "sub": "How much do you keep?",
+   "box": "kit-square",
+   "bw": 700,
+   "top": 800
+  },
+  {
+   "d": 5,
+   "t": [
+    "Where it goes"
+   ],
+   "max": 120,
+   "rows": [
+    [
+     "Price",
+     "$39.00"
+    ],
+    [
+     "Gumroad",
+     "-$4.40"
+    ],
+    [
+     "Card fee",
+     "-$1.43"
+    ],
+    [
+     "You keep",
+     "$33.17",
+     1
+    ]
+   ],
+   "gap": 0.85
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "I’ve sold 0.",
+    "*But I know the maths"
+   ],
+   "sub": "Follow to see the first one",
+   "clip": "storm",
+   "from": 28
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "caption": "Which one did you think? 1, 2 or 3?\n\nNone of them. I can't code. I tell Claude what looks wrong and it fixes it.\n\nHow I do it is in my bio.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2.4,
+   "t": [
+    "Which of these did",
+    "*a human code?"
+   ],
+   "clip": "scuttle",
+   "from": 1.2
+  },
+  {
+   "d": 1.8,
+   "t": [
+    "*1"
+   ],
+   "max": 260,
+   "clip": "crash",
+   "from": 33.8
+  },
+  {
+   "d": 1.8,
+   "t": [
+    "*2"
+   ],
+   "max": 260,
+   "clip": "exposure",
+   "from": 3
+  },
+  {
+   "d": 1.8,
+   "t": [
+    "*3"
+   ],
+   "max": 260,
+   "clip": "storm",
+   "from": 28
+  },
+  {
+   "d": 3,
+   "t": [
+    "None of them.",
+    "*I can’t code"
+   ],
+   "sub": "I tell Claude what looks wrong",
+   "clip": "plane",
+   "from": 29.5
+  }
+ ]
+}

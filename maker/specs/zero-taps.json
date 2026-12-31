@@ -1,0 +1,65 @@
+{
+ "caption": "Real numbers from my first 5 days: 10,987 views, 66 profile visits, 0 link taps, £0.\n\nPeople did watch. Then the link in my bio sent them to a free game. That's on me.\n\nI've changed it. Follow to see what the next number is.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "11,000 views.",
+    "*£0 made"
+   ],
+   "sub": "My first 5 days, all real",
+   "clip": "crash",
+   "from": 34.2
+  },
+  {
+   "d": 4,
+   "t": [
+    "Here’s where",
+    "it went wrong"
+   ],
+   "max": 120,
+   "rows": [
+    [
+     "Views",
+     "10,987"
+    ],
+    [
+     "Profile visits",
+     "66"
+    ],
+    [
+     "Link taps",
+     "0",
+     1
+    ],
+    [
+     "Sales",
+     "0",
+     1
+    ]
+   ],
+   "gap": 0.55
+  },
+  {
+   "d": 2.6,
+   "t": [
+    "My link went to",
+    "*a free game"
+   ],
+   "sub": "So nobody could buy anything",
+   "clip": "hero2",
+   "from": 4
+  },
+  {
+   "d": 2.6,
+   "t": [
+    "Fixed it.",
+    "*Now we’ll see"
+   ],
+   "sub": "Follow for the next number",
+   "box": "kit-square",
+   "bw": 720,
+   "top": 790
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "caption": "Same game, less than a week apart. I can't code.\n\nEvery time it looked wrong, I told Claude exactly what was wrong: the light, the smoke, the way the planes fell. That's the whole skill.\n\nThe 12 lessons are in my bio.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "Same game.",
+    "*Under a week apart"
+   ],
+   "sub": "Before",
+   "clip": "flak2d.jpg",
+   "panel": 1,
+   "top": 820,
+   "h": 620,
+   "pos": "20% 50%",
+   "from": 0
+  },
+  {
+   "d": 3.4,
+   "t": [
+    "*After"
+   ],
+   "max": 220,
+   "clip": "hero2",
+   "from": 11.6
+  },
+  {
+   "d": 2.4,
+   "t": [
+    "I didn’t learn",
+    "to code"
+   ],
+   "clip": "scuttle",
+   "from": 3
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "I learned to say",
+    "*what’s wrong"
+   ],
+   "sub": "12 short lessons, linked in my bio",
+   "box": "game",
+   "bw": 700,
+   "top": 790
+  }
+ ]
+}

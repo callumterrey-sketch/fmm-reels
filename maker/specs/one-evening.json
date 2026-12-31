@@ -1,0 +1,63 @@
+{
+ "caption": "Save this for a quiet evening.\n\n7pm: \"Find a problem I've already solved. Ask me questions.\"\n8pm: \"Plan the smallest version that still helps.\"\n9pm: \"Write page one in my words.\"\n10pm: \"Write an honest page to sell it.\"\n\nThen show 5 real people before you make any more. All 60 prompts are in my bio.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2,
+   "t": [
+    "Make a product",
+    "*in one evening"
+   ],
+   "sub": "4 prompts",
+   "box": "prompts",
+   "bw": 700,
+   "top": 800
+  },
+  {
+   "d": 2.5,
+   "t": [
+    "*7pm"
+   ],
+   "max": 200,
+   "ask": "Find a problem I’ve already solved. Ask me questions.",
+   "ty": 1.1
+  },
+  {
+   "d": 2.5,
+   "t": [
+    "*8pm"
+   ],
+   "max": 200,
+   "ask": "Plan the smallest version that still helps.",
+   "ty": 1
+  },
+  {
+   "d": 2.5,
+   "t": [
+    "*9pm"
+   ],
+   "max": 200,
+   "ask": "Write page one in my words.",
+   "ty": 0.9
+  },
+  {
+   "d": 2.5,
+   "t": [
+    "*10pm"
+   ],
+   "max": 200,
+   "ask": "Write an honest page to sell it.",
+   "ty": 0.9
+  },
+  {
+   "d": 2.6,
+   "t": [
+    "Then show",
+    "*5 real people"
+   ],
+   "sub": "Before you make any more",
+   "box": "starter",
+   "bw": 680,
+   "top": 790
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "caption": "I work 10-hour shifts, so I can't be on my phone all day. This has to run without me.\n\nClaude builds it, posts it and counts what happened. I get one job a day.\n\nThe system I use is in my bio.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "I work",
+    "*10-hour shifts"
+   ],
+   "sub": "So this has to run without me",
+   "clip": "exposure",
+   "from": 2.5
+  },
+  {
+   "d": 2,
+   "t": [
+    "Claude builds",
+    "*the games"
+   ],
+   "clip": "scuttle",
+   "from": 1.2
+  },
+  {
+   "d": 2,
+   "t": [
+    "It makes",
+    "*the videos"
+   ],
+   "clip": "storm",
+   "from": 27.8
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "It counts",
+    "*what happened"
+   ],
+   "max": 130,
+   "rows": [
+    [
+     "Views",
+     "10,987"
+    ],
+    [
+     "Best reel",
+     "3,278"
+    ],
+    [
+     "Sales",
+     "0",
+     1
+    ]
+   ],
+   "gap": 0.35
+  },
+  {
+   "d": 2.6,
+   "t": [
+    "I get one job",
+    "*a day"
+   ],
+   "sub": "The system’s linked in my bio",
+   "box": "system",
+   "bw": 700,
+   "top": 790
+  }
+ ]
+}

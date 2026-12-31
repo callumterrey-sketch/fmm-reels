@@ -1,0 +1,20 @@
+{
+ "caption": "Paste this into Claude tonight:\n\n\"I've got one hour and a laptop. Ask me 3 questions, then give me one small thing to make tonight that someone would pay £5 for.\"\n\nTell me what it says.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 8,
+   "t": [
+    "Instead of scrolling",
+    "*tonight"
+   ],
+   "max": 130,
+   "ask": "I’ve got one hour and a laptop. Ask me 3 questions, then give me one small thing to make tonight that someone would pay £5 for.",
+   "ty": 3,
+   "ans": [
+    "*Pause it. Copy it. Try it.*",
+    "The words are in the caption."
+   ],
+   "gap": 0.3
+  }
+ ]
+}

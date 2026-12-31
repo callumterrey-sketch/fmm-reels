@@ -1,0 +1,57 @@
+{
+ "caption": "I left a factory in 2025 to try trading and sales. Both went badly and I went back to a factory.\n\nThis time I kept the job and I'm building in the evenings, one small thing at a time, with Claude.\n\n£0 so far. If you're stuck in a job you hate, that's who I'm making this for.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "2020",
+    "*Started in a factory"
+   ],
+   "max": 250,
+   "clip": "exposure",
+   "from": 0.2
+  },
+  {
+   "d": 2.2,
+   "t": [
+    "2025",
+    "*Quit. Tried trading"
+   ],
+   "max": 250,
+   "clip": "plane",
+   "from": 29.5
+  },
+  {
+   "d": 2.2,
+   "t": [
+    "2026",
+    "*Back in a factory"
+   ],
+   "max": 250,
+   "clip": "crash",
+   "from": 34.2
+  },
+  {
+   "d": 2.4,
+   "t": [
+    "Tonight",
+    "*Building this instead"
+   ],
+   "max": 230,
+   "clip": "hero2",
+   "from": 11.6
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "2027",
+    "*Watch and see"
+   ],
+   "max": 250,
+   "sub": "£0 so far. Follow along",
+   "box": "kit-square",
+   "bw": 700,
+   "top": 800
+  }
+ ]
+}

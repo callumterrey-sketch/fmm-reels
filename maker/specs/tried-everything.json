@@ -1,0 +1,45 @@
+{
+ "caption": "I tried trading. I tried sales. I hated both.\n\nSo I stopped copying other people and asked what I'd already worked out for myself. That turned into this page.\n\n£0 so far. The goal's £10,000 a month. I'll show you all of it.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "I tried trading.",
+    "I tried sales.",
+    "*Hated both"
+   ],
+   "max": 140,
+   "clip": "crash",
+   "from": 34.2
+  },
+  {
+   "d": 2.6,
+   "t": [
+    "So I asked",
+    "*what I’d already fixed"
+   ],
+   "clip": "plane",
+   "from": 29.5
+  },
+  {
+   "d": 2.6,
+   "t": [
+    "Now I build this",
+    "*after work"
+   ],
+   "clip": "hero2",
+   "from": 11.6
+  },
+  {
+   "d": 3,
+   "t": [
+    "£0 so far.",
+    "*Goal: £10,000 a month"
+   ],
+   "sub": "Follow and watch it happen, or not",
+   "box": "kit-square",
+   "bw": 700,
+   "top": 800
+  }
+ ]
+}

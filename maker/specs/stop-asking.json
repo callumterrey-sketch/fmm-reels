@@ -1,0 +1,47 @@
+{
+ "caption": "\"Give me a business idea\" gets you the same list as everyone else.\n\nAsk this:\n\n\"What have people thanked me for in the last year? Keep asking until you find something they'd pay for.\"\n\nSave it for later. The full system is in my bio.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 4.6,
+   "t": [
+    "Stop asking Claude",
+    "*for business ideas"
+   ],
+   "max": 120,
+   "ask": "Give me a business idea",
+   "ty": 1,
+   "gap": 0.35,
+   "ans": [
+    "Dropshipping.",
+    "Print on demand.",
+    "Start a blog.",
+    "*Same list everyone gets.*"
+   ]
+  },
+  {
+   "d": 6.4,
+   "t": [
+    "Ask this instead"
+   ],
+   "max": 120,
+   "ask": "What have people thanked me for in the last year? Keep asking until you find something they’d pay for.",
+   "ty": 2.2,
+   "gap": 0.8,
+   "ans": [
+    "Who asked you for help last?",
+    "*You fix the machine nobody else can.* Write one page on the fault you get asked about most."
+   ]
+  },
+  {
+   "d": 2.4,
+   "t": [
+    "You don’t need ideas.",
+    "*You need questions"
+   ],
+   "sub": "Save this one",
+   "box": "prompts",
+   "bw": 680,
+   "top": 800
+  }
+ ]
+}

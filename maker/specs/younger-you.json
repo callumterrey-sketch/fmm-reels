@@ -1,0 +1,42 @@
+{
+ "caption": "You've already fixed something that someone else is stuck on right now.\n\nPaste this into Claude:\n\n\"Ask me 5 questions, one at a time, about what I struggled with 5 years ago and don't now. Then tell me who'd pay for help with it.\"\n\nThe full system carries on from there. It plans the product, writes it with you and makes your posts. Link in my bio.\n\n#ClaudeAI #onepersonbusiness #sidehustle #digitalproducts",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "You’ve already solved",
+    "*someone’s problem"
+   ],
+   "sub": "Claude can find it in 5 questions",
+   "box": "system",
+   "bw": 700,
+   "top": 800
+  },
+  {
+   "d": 7.2,
+   "t": [
+    "Paste this in"
+   ],
+   "max": 100,
+   "ask": "Ask me 5 questions, one at a time, about what I struggled with 5 years ago and don’t now. Then tell me who’d pay for help with it.",
+   "ty": 2.6,
+   "gap": 0.75,
+   "ans": [
+    "What did a bad day look like back then?",
+    "What finally changed it?",
+    "*Found it: eating properly on night shifts.* Other people on nights would pay for that plan."
+   ]
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "Your customer is",
+    "*younger you"
+   ],
+   "sub": "The full system is linked in my bio",
+   "box": "kit-square",
+   "bw": 700,
+   "top": 800
+  }
+ ]
+}
