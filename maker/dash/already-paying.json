@@ -1,0 +1,107 @@
+{
+ "seed": 2,
+ "size": 108,
+ "hook": "You pay for AI every month. Why hasn’t it *made you a penny?*",
+ "q": "What do you need?",
+ "ask": "Write a funny birthday message for my uncle. He likes golf.",
+ "title": "Your AI this month",
+ "date": "Be honest",
+ "note": "Example month",
+ "btn": "Ask it better",
+ "done": "Start with the first one",
+ "focus": [
+  540,
+  640
+ ],
+ "mid": [
+  "A genius in your pocket. *For recipes.*",
+  "Same £20. *Ask it these instead.*"
+ ],
+ "end": "These questions are in the AI Business Kit. *Link in my bio.*",
+ "endsub": "$39. Made for evenings after work.",
+ "cards": [
+  {
+   "k": "num",
+   "h": "What you paid",
+   "n": 20,
+   "p": "£",
+   "s": "every month",
+   "x": "1/6",
+   "y": "2/4"
+  },
+  {
+   "k": "num",
+   "h": "It made you",
+   "n": 0,
+   "p": "£",
+   "s": "so far",
+   "x": "6/9",
+   "y": "2/4",
+   "g": 1
+  },
+  {
+   "k": "bars",
+   "h": "What you asked it for",
+   "v": [
+    14,
+    9,
+    6,
+    0
+   ],
+   "l": [
+    "Recipes",
+    "Emails",
+    "Jokes",
+    "Money"
+   ],
+   "x": "9/13",
+   "y": "2/5"
+  },
+  {
+   "k": "list",
+   "h": "What it could be answering",
+   "x": "1/9",
+   "y": "4/8",
+   "rows": [
+    [
+     "What have I already solved?",
+     "1",
+     "Not asked",
+     "Asked"
+    ],
+    [
+     "Who’d pay for help with it?",
+     "2",
+     "Not asked",
+     "Asked"
+    ],
+    [
+     "What could I sell them?",
+     "3",
+     "Not asked",
+     "Asked"
+    ],
+    [
+     "What do I post today?",
+     "4",
+     "Not asked",
+     "Asked"
+    ],
+    [
+     "What’s tonight’s job?",
+     "5",
+     "Not asked",
+     "Asked"
+    ]
+   ]
+  },
+  {
+   "k": "do",
+   "h": "Do this next",
+   "t": "You’re already paying for it. Give it a job.",
+   "b": "Ask it better",
+   "x": "9/13",
+   "y": "5/8"
+  }
+ ]
+}
