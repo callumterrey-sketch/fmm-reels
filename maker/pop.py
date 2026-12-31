@@ -34,7 +34,7 @@ with sync_playwright() as p:
         s=json.load(open(f'pop/{n}.json'));g.evaluate('s=>load(s)',s);g.wait_for_timeout(600);D=s['D']
         if mode=='look':
             fs=[]
-            for t in (0,1,2.2,4,6,7.1,8.2,10,D-.3): g.evaluate('t=>go(t)',t);f=f'/tmp/q{len(fs)}.png';g.screenshot(path=f);fs.append(f)
+            for t in (0,1.4,3.6,5.6,6.7,7.2,8.6,10,D-.3): g.evaluate('t=>go(t)',t);f=f'/tmp/q{len(fs)}.png';g.screenshot(path=f);fs.append(f)
             subprocess.run(['montage',*fs,'-resize','250x','-tile','9x1','-geometry','+4+0',f'out/{n}.jpg'],check=True);continue
         sound(s,f'/tmp/{n}.wav');t=f'out/{n}.tmp.mp4'
         e=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-i',f'/tmp/{n}.wav','-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',t],stdin=subprocess.PIPE)

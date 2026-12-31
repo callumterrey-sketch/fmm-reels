@@ -1,0 +1,133 @@
+{
+ "kind": "board",
+ "seed": 0,
+ "D": 12.6,
+ "hits": [
+  [
+   3.4,
+   0.9
+  ],
+  [
+   6.3,
+   1
+  ],
+  [
+   7.8,
+   0.7
+  ],
+  [
+   10.25,
+   0.6
+  ]
+ ],
+ "flaps": [
+  [
+   -0.9,
+   0.42,
+   7
+  ],
+  [
+   6.3,
+   0.13,
+   7
+  ]
+ ],
+ "tx": [
+  {
+   "s": "Where your evening *really goes:*",
+   "a": 0,
+   "b": 6.1,
+   "z": 106,
+   "y": 160
+  },
+  {
+   "s": "Keep the sofa. *Take one hour.*",
+   "a": 6.4,
+   "b": 10.1,
+   "z": 120,
+   "y": 170
+  },
+  {
+   "s": "It’s in the AI Business Kit. *Link in my bio.*",
+   "p": "$39. Made for evenings after work.",
+   "a": 10.25,
+   "z": 104,
+   "y": 150
+  }
+ ],
+ "h": [
+  "TUESDAY",
+  "TUESDAY, BETTER"
+ ],
+ "h2": [
+  "",
+  ""
+ ],
+ "f": [
+  "Built today: *nothing.*",
+  "Same evening. *One hour changed.*"
+ ],
+ "a": [
+  [
+   "6:00",
+   "Home"
+  ],
+  [
+   "6:20",
+   "Sofa"
+  ],
+  [
+   "6:30",
+   "Phone"
+  ],
+  [
+   "7:30",
+   "Dinner"
+  ],
+  [
+   "8:00",
+   "Phone again",
+   1
+  ],
+  [
+   "9:00",
+   "One more episode"
+  ],
+  [
+   "11:00",
+   "“I’ll start tomorrow”",
+   1
+  ]
+ ],
+ "b": [
+  [
+   "6:00",
+   "Home"
+  ],
+  [
+   "6:20",
+   "Sofa"
+  ],
+  [
+   "6:30",
+   "Phone"
+  ],
+  [
+   "7:30",
+   "Dinner"
+  ],
+  [
+   "8:00",
+   "One hour with AI",
+   1
+  ],
+  [
+   "9:00",
+   "One more episode"
+  ],
+  [
+   "11:00",
+   "Bed. You started"
+  ]
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "kind": "phone",
+ "seed": 0,
+ "D": 12.8,
+ "day": "Monday",
+ "clock": "05:45",
+ "hits": [
+  [
+   7.4,
+   0.8
+  ],
+  [
+   10.5,
+   0.6
+  ]
+ ],
+ "pings": [
+  0,
+  1.0,
+  2.2,
+  3.4,
+  4.7,
+  7.4
+ ],
+ "tx": [
+  {
+   "s": "Your phone at 5:45am. *Every Monday.*",
+   "a": 0,
+   "b": 7.1,
+   "z": 112,
+   "y": 170
+  },
+  {
+   "s": "Give one hour *to yourself.*",
+   "a": 7.5,
+   "b": 10.4,
+   "z": 122,
+   "y": 170
+  },
+  {
+   "s": "It’s in the AI Business Kit. *Link in my bio.*",
+   "p": "$39. Made for evenings after work.",
+   "a": 10.5,
+   "z": 104,
+   "y": 150
+  }
+ ],
+ "n": [
+  [
+   "Alarm. Snooze used twice.",
+   "",
+   -1,
+   "Clock",
+   0,
+   "C",
+   "#4b4136"
+  ],
+  [
+   "Shift starts at 6.",
+   "",
+   1.0,
+   "Work",
+   0,
+   "W",
+   "#7a3324"
+  ],
+  [
+   "Machine’s down again.",
+   "",
+   2.2,
+   "Work",
+   0,
+   "W",
+   "#7a3324"
+  ],
+  [
+   "Can you cover Saturday?",
+   "",
+   3.4,
+   "Work",
+   0,
+   "W",
+   "#7a3324"
+  ],
+  [
+   "And Sunday?",
+   "",
+   4.7,
+   "Work",
+   0,
+   "W",
+   "#7a3324"
+  ],
+  [
+   "Tonight, 8 till 9. Let’s build something that’s yours.",
+   "g",
+   7.4,
+   "Your AI"
+  ]
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "kind": "phone",
+ "seed": 2,
+ "D": 12.8,
+ "day": "Friday",
+ "clock": "21:12",
+ "hits": [
+  [
+   8.0,
+   0.7
+  ],
+  [
+   10.6,
+   0.6
+  ]
+ ],
+ "pings": [
+  0,
+  1.0,
+  2.3,
+  3.6,
+  5.0,
+  6.4,
+  8.0
+ ],
+ "tx": [
+  {
+   "s": "If your subscriptions *could talk:*",
+   "a": 0,
+   "b": 7.8,
+   "z": 118,
+   "y": 170
+  },
+  {
+   "s": "One of them can *build with you.*",
+   "a": 8.1,
+   "b": 10.5,
+   "z": 116,
+   "y": 170
+  },
+  {
+   "s": "It’s in the AI Business Kit. *Link in my bio.*",
+   "p": "$39. Made for evenings after work.",
+   "a": 10.6,
+   "z": 104,
+   "y": 150
+  }
+ ],
+ "n": [
+  [
+   "Four hours last night. Proud of you.",
+   "",
+   -1,
+   "Films, £11 a month",
+   0,
+   "F",
+   "#8f2f2a"
+  ],
+  [
+   "Who is this?",
+   "",
+   1.0,
+   "Gym, £28 a month",
+   0,
+   "G",
+   "#2d5f86"
+  ],
+  [
+   "Skip, skip, skip.",
+   "",
+   2.3,
+   "Music, £12 a month",
+   0,
+   "M",
+   "#2f7348"
+  ],
+  [
+   "Same again?",
+   "",
+   3.6,
+   "Takeaway",
+   0,
+   "T",
+   "#8a5a1c"
+  ],
+  [
+   "You haven’t opened me since spring.",
+   "",
+   5.0,
+   "Language app",
+   0,
+   "L",
+   "#57418c"
+  ],
+  [
+   "I’ve got a few ideas.",
+   "",
+   6.4,
+   "Your AI, £20 a month"
+  ],
+  [
+   "Give me one evening.",
+   "g",
+   8.0,
+   "Your AI, £20 a month"
+  ]
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "kind": "receipt",
+ "seed": 2,
+ "D": 12.6,
+ "stamp": "EXPIRED",
+ "hits": [
+  [
+   6.2,
+   1
+  ],
+  [
+   7.1,
+   0.5
+  ],
+  [
+   10.35,
+   0.6
+  ]
+ ],
+ "ticks": [
+  0,
+  5.2,
+  0.14
+ ],
+ "tx": [
+  {
+   "s": "Your 2026 excuses. *Itemised.*",
+   "a": 0,
+   "b": 5.95,
+   "z": 124,
+   "y": 170
+  },
+  {
+   "s": "2027. *One evening.*",
+   "a": 7.5,
+   "b": 10.2,
+   "z": 130,
+   "y": 180
+  },
+  {
+   "s": "It’s in the AI Business Kit. *Link in my bio.*",
+   "p": "$39. Made for evenings after work.",
+   "a": 10.35,
+   "z": 104,
+   "y": 150
+  }
+ ],
+ "a": {
+  "t": "EXCUSES, 2026",
+  "s": "example customer copy",
+  "l": [
+   [
+    "Too tired",
+    "x141"
+   ],
+   [
+    "No ideas",
+    "x88"
+   ],
+   [
+    "After payday",
+    "x12"
+   ],
+   [
+    "After summer",
+    "x1"
+   ],
+   [
+    "After Christmas",
+    "x1"
+   ],
+   "-",
+   [
+    "VALID UNTIL",
+    "",
+    "t"
+   ],
+   [
+    " ",
+    " "
+   ],
+   [
+    " ",
+    " "
+   ],
+   [
+    " ",
+    " "
+   ],
+   [
+    " ",
+    " "
+   ]
+  ]
+ },
+ "b": {
+  "t": "ONE EVENING",
+  "s": "pay with an hour",
+  "l": [
+   "-",
+   [
+    "Hour on the sofa, with AI",
+    "1"
+   ],
+   [
+    "Problem you’ve solved",
+    "1"
+   ],
+   [
+    "Person to ask",
+    "1"
+   ],
+   [
+    "Excuses",
+    "0"
+   ],
+   "-",
+   [
+    "STARTED",
+    "YES",
+    "t"
+   ]
+  ]
+ }
+}

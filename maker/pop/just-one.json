@@ -1,0 +1,87 @@
+{
+ "kind": "phone",
+ "seed": 1,
+ "D": 13.0,
+ "day": "What if",
+ "clock": "19:03",
+ "tag": "Imagined",
+ "tag2": "For real, today",
+ "zero": 7.6,
+ "hits": [
+  [
+   0.45,
+   0.9
+  ],
+  [
+   7.6,
+   0.9
+  ],
+  [
+   10.8,
+   0.6
+  ]
+ ],
+ "pings": [
+  0.45,
+  2.6,
+  5.0,
+  8.0
+ ],
+ "tx": [
+  {
+   "s": "What if you only made *one sale?*",
+   "a": 0,
+   "b": 4.6,
+   "z": 128,
+   "y": 160
+  },
+  {
+   "s": "It isn’t £10,000. *It’s proof.*",
+   "a": 4.8,
+   "b": 7.5,
+   "z": 124,
+   "y": 160
+  },
+  {
+   "s": "I’m still waiting *for mine.*",
+   "a": 7.8,
+   "b": 10.7,
+   "z": 124,
+   "y": 160
+  },
+  {
+   "s": "Build yours with me. *Link in my bio.*",
+   "p": "The AI Business Kit, $39. No income promised.",
+   "a": 10.8,
+   "z": 112,
+   "y": 140
+  }
+ ],
+ "n": [
+  [
+   "Evening plan for shift workers",
+   "m",
+   0.45,
+   "New sale",
+   9
+  ],
+  [
+   "A stranger just paid for something you made.",
+   "",
+   2.6,
+   "Your AI, now"
+  ],
+  [
+   "You made it on a Tuesday night.",
+   "",
+   5.0,
+   "Your AI, now"
+  ],
+  [
+   "Tonight’s job: show it to one more person.",
+   "g",
+   8.0,
+   "Your AI, now"
+  ]
+ ]
+}
