@@ -27,19 +27,20 @@
 .bt{margin-top:auto;background:#ffb000;color:#170e02;border-radius:18px;font-size:36px;font-weight:780;text-align:center;padding:20px}.do{font-size:41px;font-weight:720;line-height:1.16;letter-spacing:-.025em;margin-top:12px}
 .cu{position:absolute;left:0;top:0;z-index:9}.cu svg{width:52px;height:52px;filter:drop-shadow(0 4px 6px #0009)}.cu span{position:absolute;left:40px;top:44px;font-size:25px;font-weight:750;padding:6px 15px;border-radius:99px;white-space:nowrap;color:#120b02}
 #ex{position:absolute;right:46px;bottom:7px;font-size:20px;color:#a08a6c}
-</style><body><div id="room"></div><div id="s2"><div id="cm2"><div id="deck"></div></div></div><div id="st"><div id="cam"><div id="lap"><div id="lid"><div id="scr"><div id="db"></div><div id="pr"><h3>What should we build?</h3><div id="pb"></div></div><div id="cs"></div><div id="ex"></div><div id="sheen"></div></div></div></div></div></div><div id="tx"></div><div id="m0" class="md"></div><div id="m1" class="md"></div><div id="en"></div>
+</style><body><div id="room"></div><div id="s2"><div id="cm2"><div id="deck"></div></div></div><div id="st"><div id="cam"><div id="lap"><div id="lid"><div id="scr"><div id="db"></div><div id="pr"><h3 id="qh"></h3><div id="pb"></div></div><div id="cs"></div><div id="ex"></div><div id="sheen"></div></div></div></div></div></div><div id="tx"></div><div id="m0" class="md"></div><div id="m1" class="md"></div><div id="en"></div>
 <script>
 const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),es=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},ou=x=>1-Math.pow(1-cl(x),4),mix=(a,b,k)=>a+(b-a)*k,h=s=>s.replace(/\*([^*]+)\*/g,'<b>$1</b>');
 $('deck').innerHTML=[14,14,13,12].map(n=>'<div class="r">'+'<i></i>'.repeat(n)+'</div>').join('')+'<div class="r"><i></i><i></i><i></i><i style="flex:6"></i><i></i><i></i><i></i></div><div class="p"></div>';
 let R=7;const rn=()=>(R=R*16807%2147483647)/2147483647;$('room').innerHTML=Array.from({length:16},()=>{const s=40+rn()*90;return`<div class="bk" style="left:${rn()*1160}px;top:${150+rn()*900}px;width:${s}px;height:${s}px;background:#ffae3b;opacity:${.05+rn()*.13}"></div>`}).join('');
 let S,cards,box;
 const cur=(c,l)=>`<div class="cu"><svg viewBox="0 0 24 24"><path d="M4 2l16 10-7 1.6L9.500 21z" fill="${c}" stroke="#120b02" stroke-width="1.3"/></svg>${l?`<span style="background:${c}">${l}</span>`:''}</div>`;
-function load(s){S=s;R=7;$('tx').innerHTML=h(s.hook);$('en').innerHTML=h(s.end)+`<p>${s.endsub}</p>`;$('ex').textContent=s.note;s.mid.forEach((m,i)=>$('m'+i).innerHTML=h(m));
+function load(s){S=s;R=7;$('tx').innerHTML=h(s.hook);$('en').innerHTML=h(s.end)+`<p>${s.endsub}</p>`;$('ex').textContent=s.note;$('qh').textContent=s.q||'What should we build?';s.mid.forEach((m,i)=>$('m'+i).innerHTML=h(m));
  $('tx').style.fontSize=(s.size||104)+'px';
  $('db').innerHTML=`<div class="top"><b>${s.title}</b><span>${s.date}</span></div>`+s.cards.map(c=>{const g=`grid-column:${c.x};grid-row:${c.y}`;let b='';
   if(c.k=='num')b=`<div class="n" data-n="${c.n}" data-p="${c.p||''}" ${c.z?`style="font-size:${c.z}px"`:''}></div><small>${c.s||''}</small>`;
   if(c.k=='list')b=`<div class="li">${c.rows.map(r=>`<div><span>${r[0]}</span><em>${r[1]}</em><s>${r[2]}</s></div>`).join('')}</div>`;
   if(c.k=='bars'){const m=Math.max(...c.v);b=`<div class="bs">${c.v.map((v,i)=>`<div class="${v==m?'h':''}">${v}<i data-v="${v/m}"></i>${c.l[i]}</div>`).join('')}</div>`}
+  if(c.k=='tx')b=`<div class="do" style="margin:auto 0;font-size:54px">${c.t}</div>`;
   if(c.k=='do')b=`<div class="do">${c.t}</div><div class="bt" id="bt">${c.b}</div>`;
   return`<div class="c ${c.g?'g':''}" style="${g}"><h4>${c.h}</h4>${b}</div>`}).join('');
  $('cs').innerHTML=cur('#ffb000','Layout')+cur('#7fd6ff','Numbers')+cur('#9ff0b8','Messages')+cur('#fff');
@@ -64,7 +65,7 @@ function go(t){
  cards.forEach((c,i)=>{const a=T.build+.15+i*(3/cards.length),u=ou((t-a)/.55);c.style.opacity=cl((t-a)/.12);c.style.transform=`translateY(${(1-u)*70}px) scale(${mix(.8,1,u)})`;const lit=cl(1-(t-a-.2)/.7)*cl((t-a)/.1);c.style.boxShadow=`0 0 0 ${lit*6}px #ffb000`;
   c.querySelectorAll('[data-n]').forEach(z=>z.textContent=z.dataset.p+Math.round(+z.dataset.n*ou((t-a-.15)/.9)).toLocaleString('en-GB'));
   c.querySelectorAll('[data-v]').forEach((z,j)=>z.style.height=(z.dataset.v*72*ou((t-a-.15-j*.05)/.7))+'%');
-  c.querySelectorAll('.li div').forEach((z,j)=>{z.style.opacity=cl((t-a-.15-j*.09)/.2);const s=z.lastChild,on=t>T.flip+.55+j*.22,r=S.cards[i].rows[j];s.textContent=on?r[3]:r[2];s.className=/^Fix/.test(s.textContent)?'gd':r[2]=='Working'||on&&r[3]!=r[2]?'ok':'';const q=cl((t-T.flip-.55-j*.22)/.25);s.style.transform=on&&r[3]!=r[2]?`scale(${1+.22*Math.sin(Math.PI*q)})`:''})});
+  c.querySelectorAll('.li div').forEach((z,j)=>{z.style.opacity=cl((t-a-.15-j*.09)/.2);const s=z.lastChild,on=t>T.flip+.55+j*.22,r=S.cards[i].rows[j];s.textContent=on?r[3]:r[2];s.className=/^(Fix|Tonight)/.test(s.textContent)?'gd':r[2]=='Working'||on&&r[3]!=r[2]?'ok':'';const q=cl((t-T.flip-.55-j*.22)/.25);s.style.transform=on&&r[3]!=r[2]?`scale(${1+.22*Math.sin(Math.PI*q)})`:''})});
  const cs=[...document.querySelectorAll('.cu')];for(let j=0;j<3;j++){const own=box.map((b,i)=>[b,T.build+.15+i*(3/box.length)]).filter((_,i)=>i%3==j);let x=800+j*160-160,y=1080;own.forEach(([b,a])=>{const u=es((t-a+.55)/.55);x=mix(x,b[0]+b[2]*.72,u);y=mix(y,b[1]+b[3]*.62,u)});const ex=es((t-T.bend+.15)/.7);y=mix(y,1160,ex);cs[j].style.transform=`translate(${x+Math.sin(t*5+j)*5}px,${y+Math.cos(t*4+j)*5}px)`;cs[j].style.opacity=t>T.build-.4&&ex<1?1:0}
  const u=es((t-T.bend)/.85),pr=cl(1-Math.abs(t-T.click-.06)/.12);cs[3].style.transform=`translate(${mix(1500,S.bt[0]+S.bt[2]*.58,u)}px,${mix(1050,S.bt[1]+S.bt[3]*.5,u)}px) scale(${1.5-pr*.25})`;cs[3].style.opacity=t>T.bend&&t<T.out?1:0;
  $('bt').style.transform=`scale(${1-pr*.06})`;$('bt').textContent=t>T.click+.1?S.done:S.btn;$('bt').style.background=t>T.click+.1?'#a3f0c1':''}

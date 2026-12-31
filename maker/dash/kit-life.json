@@ -1,0 +1,95 @@
+{
+ "seed": 1,
+ "size": 112,
+ "hook": "It asks about your life. Then plans your *2027 business.*",
+ "q": "What have you got better at that used to beat you?",
+ "ask": "Getting fit around 10-hour shifts. I used to quit after a week every time.",
+ "title": "Your business",
+ "date": "Made around your job",
+ "note": "Illustration, example answers",
+ "btn": "What do I do tonight?",
+ "done": "Ask 5 people about it",
+ "focus": [
+  540,
+  640
+ ],
+ "mid": [
+  "It finds *who would pay for it.*",
+  "Then it gives you *one job a day.*"
+ ],
+ "end": "It’s in the AI Business Kit.\n*Link in my bio.*",
+ "endsub": "$39. Nine guides, tools and prompt packs.",
+ "cards": [
+  {
+   "k": "tx",
+   "h": "Who it’s for",
+   "t": "You, two years ago",
+   "x": "1/6",
+   "y": "2/4",
+   "g": 1
+  },
+  {
+   "k": "num",
+   "h": "A price to try",
+   "n": 19,
+   "p": "£",
+   "s": "test it first",
+   "x": "6/9",
+   "y": "2/4",
+   "z": 92
+  },
+  {
+   "k": "tx",
+   "h": "What to make",
+   "t": "A 4-week plan for people on long shifts",
+   "x": "9/13",
+   "y": "2/5"
+  },
+  {
+   "k": "list",
+   "h": "Your plan",
+   "x": "1/9",
+   "y": "4/8",
+   "rows": [
+    [
+     "A problem you’ve solved",
+     "Step 1",
+     "Waiting",
+     "Found"
+    ],
+    [
+     "Someone who’d pay for it",
+     "Step 2",
+     "Waiting",
+     "Found"
+    ],
+    [
+     "A small product",
+     "Step 3",
+     "Waiting",
+     "Planned"
+    ],
+    [
+     "Your first posts",
+     "Step 4",
+     "Waiting",
+     "Written"
+    ],
+    [
+     "One job a day",
+     "Step 5",
+     "Waiting",
+     "Tonight’s job"
+    ]
+   ]
+  },
+  {
+   "k": "do",
+   "h": "Do this next",
+   "t": "Don’t build it yet. See if anyone wants it.",
+   "b": "What do I do tonight?",
+   "x": "9/13",
+   "y": "5/8"
+  }
+ ]
+}
