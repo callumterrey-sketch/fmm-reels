@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clock Off 2027</title><style>
+@font-face{font-family:A;src:url(data:font/woff2;base64,@@F@@);font-weight:100 900;font-stretch:62% 125%}
+:root{color-scheme:dark;--g:#ffb52e;--ink:#fff6e6;--soft:#cdbfa8;--glass:rgba(12,17,28,.72);--ln:rgba(255,236,205,.16)}
+*{box-sizing:border-box;min-width:0;margin:0}[hidden]{display:none!important}
+html{height:100%}body{min-height:100%;color:var(--ink);font:500 16px/1.45 A,system-ui,sans-serif;font-variant-numeric:tabular-nums;background:#0a1020}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(6,10,20,.35),rgba(6,10,20,.1) 40%,rgba(6,10,20,.72)),url(data:image/jpeg;base64,@@BG@@) 60% 30%/cover}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#app{position:relative;max-width:1360px;margin:auto;padding:22px 28px 28px;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) 372px;grid-template-rows:auto 1fr auto;gap:18px}
+header{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:14px}header p{font-weight:650;color:#efe2cb;text-shadow:0 1px 8px #000}.t{min-height:44px;padding:9px 14px;border-radius:12px;font-weight:650;color:#efe2cb;text-shadow:0 1px 8px #000}.t:hover{background:rgba(255,255,255,.14)}
+#hero{align-self:end;padding:6px 2px;text-shadow:0 2px 24px rgba(0,0,0,.75)}#hero strong{display:block;font-size:clamp(84px,13vw,188px);font-weight:870;letter-spacing:-.065em;line-height:.84;color:var(--g)}#hero h1{font-size:clamp(24px,2.9vw,40px);font-weight:800;letter-spacing:-.035em;line-height:1.08;margin-top:14px;max-width:20ch;text-wrap:balance}
+.c{background:var(--glass);border:1px solid var(--ln);border-radius:24px;padding:22px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#side{grid-row:2/4;grid-column:2;display:flex;flex-direction:column;gap:18px;align-self:end}
+h2{font-size:17px;font-weight:720;color:var(--soft);letter-spacing:-.01em}
+#job{font-size:29px;font-weight:810;letter-spacing:-.035em;line-height:1.1;margin:8px 0 16px;overflow-wrap:anywhere}.y{background:var(--g);color:#1b1100;font-weight:810;padding:13px 20px;border-radius:15px;min-height:50px}.y:hover{background:#ffc75c}.o{border:1.5px solid rgba(255,236,205,.34);font-weight:700;padding:12px 17px;border-radius:15px;min-height:50px}.o:hover{background:rgba(255,255,255,.1)}.r{display:flex;flex-wrap:wrap;gap:10px}
+#ls{list-style:none;padding:0;margin:10px 0 4px;max-height:208px;overflow:auto}#ls li{display:flex;gap:8px;align-items:center;border-top:1px solid var(--ln)}#ls li:first-child{border:0}#ls button{min-height:42px;text-align:left}#ls .n{flex:1;padding:7px 0;font-weight:600;overflow-wrap:anywhere}#ls .n:hover{color:var(--g)}#ls .x{width:42px;color:var(--soft);text-align:center;border-radius:10px}#ls .x:hover{background:rgba(255,255,255,.12);color:#fff}
+.in{width:100%;background:rgba(4,8,16,.6);border:1.5px solid rgba(255,236,205,.26);border-radius:15px;padding:12px 16px;min-height:50px}.in::placeholder{color:#a99c86}
+#yr{grid-column:1;display:grid;gap:12px}#yh{display:flex;justify-content:space-between;gap:10px 22px;flex-wrap:wrap;align-items:baseline}#yh b{font-weight:760;font-size:19px;letter-spacing:-.02em}#k{display:flex;gap:16px;color:var(--soft);font-size:15px;flex-wrap:wrap}#k span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:7px;vertical-align:-1px;background:var(--b)}
+#g{display:grid;grid-template-columns:repeat(53,1fr);grid-template-rows:repeat(7,auto);grid-auto-flow:column;gap:3px}#g button{aspect-ratio:1;border-radius:28%;background:#34415a;padding:0}#g .f{background:#9a6a1c}#g .u{background:#ffd27a;box-shadow:0 0 10px #ffb52e}#g .p:not(.u){opacity:.32}#g .n{outline:2.5px solid #fff;outline-offset:1px}#g button:hover{outline:2px solid #fff}#mo{display:grid;grid-template-columns:repeat(12,1fr);font-size:13px;color:var(--soft)}
+#ob{position:relative;min-height:100vh;display:grid;place-content:center;justify-items:center;padding:24px;text-align:center}#ob form{width:min(680px,92vw)}#ob h1{font-size:clamp(34px,5.4vw,62px);font-weight:850;letter-spacing:-.05em;line-height:1;text-wrap:balance;text-shadow:0 2px 24px #000}#ob .in{font-size:21px;min-height:68px;border-radius:22px;margin:28px 0 14px;padding:14px 22px;background:rgba(8,12,22,.82)}#ob .r{justify-content:center}#ob .o{background:rgba(8,12,22,.6);font-weight:600}#er{min-height:28px;margin-top:14px;color:#ffd894;font-weight:650;text-shadow:0 1px 8px #000}
+#tm{position:fixed;inset:0;background:rgba(5,8,16,.9);display:grid;place-content:center;justify-items:center;gap:20px;text-align:center;padding:24px}#tm b{font-size:clamp(90px,20vw,230px);font-weight:870;letter-spacing:-.065em;line-height:.9;color:var(--g)}#tm p{font-size:24px;font-weight:700;max-width:26ch}
+footer{position:relative;text-align:center;padding:0 20px 22px;color:#d8cab2;font-size:15px;text-shadow:0 1px 6px #000}footer a{color:#ffd27a;font-weight:650}
+@media(max-width:900px){#app{grid-template-columns:minmax(0,1fr);grid-template-rows:none;padding:16px}#side,#yr{grid-column:1;grid-row:auto}#hero{padding-top:70px}#g{grid-template-columns:repeat(27,1fr);grid-template-rows:none;grid-auto-flow:row}#mo{display:none}}
+</style></head><body>
+<div id="ob" hidden><form id="qf"><h1 id="q"></h1><input class="in" id="a" autocomplete="off" aria-labelledby="q"><div class="r" id="ch"></div><div id="er" role="status"></div></form></div>
+<div id="app" hidden><header><p id="dt"></p><div class="r"><button class="t" id="sv">Save a copy</button><button class="t" id="op">Open a copy</button><button class="t" id="re">Change my shifts</button><input type="file" id="up" accept=".json" hidden></div></header>
+<section id="hero"><strong id="h"></strong><h1 id="ht"></h1></section>
+<section class="c" id="yr"><div id="yh"><b id="yt"></b><div id="k"><span style="--b:#34415a">Shift</span><span style="--b:#9a6a1c">Day off</span><span style="--b:#ffd27a">You built something</span></div></div><div><div id="g"></div><div id="mo"></div></div></section>
+<aside id="side"><section class="c"><h2 id="tn"></h2><p id="job"></p><div class="r"><button class="y" id="go">Start the clock</button><button class="o" id="dn">Done</button></div></section>
+<section class="c"><h2>After that</h2><ol id="ls"></ol><form id="jf"><input class="in" id="ji" autocomplete="off" placeholder="Add a job in one line" aria-label="Add a job"></form></section></aside></div>
+<div id="tm" hidden><p id="tj"></p><b id="tt"></b><div class="r"><button class="y" id="tp">Pause</button><button class="o" id="ts">Stop here and count it</button></div></div>
+<footer id="ft" hidden>Everything stays in this browser. Not sure what to build? <a href="https://onepersonwealth.gumroad.com" target="_blank" rel="noopener">One Person Wealth</a></footer>
+<script>
+const $=i=>document.getElementById(i),K='clock-off-27',Y=2027,MO='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),WD='sunday monday tuesday wednesday thursday friday saturday'.split(' ');
+let d=null;try{d=JSON.parse(localStorage.getItem(K))}catch{}
+const keep=()=>{try{localStorage.setItem(K,JSON.stringify(d))}catch{}};
+const DEMO=new URLSearchParams(location.search).get('now');const t0=Date.now(),NOW=()=>DEMO?new Date(new Date(DEMO).getTime()+Date.now()-t0):new Date();
+const num=x=>Math.round(Date.UTC(x.getFullYear(),x.getMonth(),x.getDate())/864e5),iso=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
+const clock=(h,m,a)=>{h=+h;if(a=='pm'&&h<12)h+=12;if(a=='am'&&h==12)h=0;return h+(+m||0)/60};
+const say=h=>{h=(h+24)%24;const m=Math.round(h%1*60),H=Math.floor(h);return H==0&&!m?'midnight':((H%12)||12)+(m?':'+String(m).padStart(2,'0'):'')+(H<12?'am':'pm')};
+function shifts(s){s=s.toLowerCase().replace(/[–—]/g,'-');const o={};
+ const r=s.match(/(\d+)\s*(?:days?\s*)?(?:on|x)\D{0,8}?(\d+)\s*(?:days?\s*)?off/)||s.match(/\b([2-7])\s*(?:on|x)\s*([2-7])\b/);
+ let u=r?s.replace(r[0],' '):s;const t=u.match(/(\d{1,2})(?:[:.](\d\d))?\s*(am|pm)?\s*(?:-|to|til|till|until)\s*(\d{1,2})(?:[:.](\d\d))?\s*(am|pm)?/);
+ if(t){let a=clock(t[1],t[2],t[3]),b=clock(t[4],t[5],t[6]);if(!t[3]&&!t[6]&&b<=a&&b<12)b+=12;if(!t[3]&&t[6]=='pm'&&a<12&&a+12<b)a=a;o.s=a%24;o.e=b%24}else if(/night/.test(s)){o.s=22;o.e=6}else{o.s=9;o.e=17}
+ if(r&&+r[1]&&+r[2]){o.on=+r[1];o.off=+r[2];return o}
+ const nm=x=>WD.findIndex(w=>w.startsWith(x.slice(0,3))),w=[...s.matchAll(/\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*/g)].map(x=>nm(x[1]));
+ if(w.length==2&&/(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s*(?:-|to)\s*(mon|tue|wed|thu|fri|sat|sun)/.test(s)){o.d=[];for(let i=w[0];;i=(i+1)%7){o.d.push(i);if(i==w[1])break}}else if(w.length)o.d=[...new Set(w)];
+ else if(t||/nine to five|9\s*to\s*5|weekday/.test(s))o.d=[1,2,3,4,5];else return null;return o}
+function day(s){s=s.toLowerCase();const n=NOW();if(/today/.test(s))return iso(n);if(/tomorrow/.test(s)){n.setDate(n.getDate()+1);return iso(n)}
+ let m=s.match(/(\d{1,2})(?:st|nd|rd|th)?\s*(?:of\s*)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/);if(m){return iso(new Date(Y,MO.findIndex(x=>x.toLowerCase()==m[2]),+m[1]))}
+ m=s.match(/(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s*(\d{1,2})/);if(m)return iso(new Date(Y,MO.findIndex(x=>x.toLowerCase()==m[1]),+m[2]));
+ m=s.match(/(\d{1,2})[\/.](\d{1,2})/);if(m&&+m[2]<13)return iso(new Date(Y,+m[2]-1,+m[1]));
+ const w=WD.findIndex(x=>new RegExp('\\b'+x.slice(0,3)).test(s));if(w>=0){do n.setDate(n.getDate()+1);while(n.getDay()!=w);return iso(n)}return null}
+function hours(s){const v=[...s.toLowerCase().replace(/half an hour|half/g,'0.5').replace(/\ban? hour/g,'1 hour').replace(/one/g,'1').replace(/two/g,'2').replace(/three/g,'3').matchAll(/(\d+(?:\.\d+)?)\s*(m(?:in)?)?/g)].map(x=>x[2]?x[1]/60:+x[1]);if(!v.length)return null;return{w:Math.min(v[0],12),f:Math.min(v[1]??v[0],16)}}
+const P=x=>{const[y,m,k]=x.split('-');return new Date(y,m-1,k)};
+const works=(x,o=d)=>{if(o.sh.on){const c=o.sh.on+o.sh.off;return((num(x)-num(P(o.sh.a)))%c+c)%c<o.sh.on}return o.sh.d.includes(x.getDay())};
+const Q=[['What shifts do you work?','Say it how you’d text it',['Mon to Fri, 9 to 5','4 on 4 off, 6am to 6pm','Mon to Thu nights, 10pm to 6am'],v=>{const s=shifts(v);if(!s)return'Try something like “4 on 4 off, 6am to 6pm” or “Mon to Fri, 9 to 5”.';n.sh=s}],
+['When does your next run of shifts start?','A day or a date',['Today','Tomorrow','Monday'],v=>{const s=day(v);if(!s)return'Try “Monday” or “4 Jan”.';n.sh.a=s},()=>n.sh.on],
+['How long could you give it after a shift, and on a day off?','1 hour after work, 3 on days off',['1 hour after work, 3 on days off','30 min after work, 2 hours on days off','Nothing after work, 4 on days off'],v=>{const s=hours(v.replace(/nothing|none|no time/i,'0'));if(!s||!(s.w+s.f))return'Try “1 hour after work, 3 on days off”.';n.h=s}],
+['What do you want to have built by the end of 2027?','One line. You can change it later',['A small thing that sells online','A page about what I do','I don’t know yet'],v=>{n.goal=v.trim()}]];
+let n,qi=0;const ask=()=>{while(Q[qi]&&Q[qi][4]&&!Q[qi][4]())qi++;if(!Q[qi]){finish();return}const q=Q[qi];$('ob').hidden=0;$('app').hidden=$('ft').hidden=1;$('q').textContent=q[0];$('a').value='';$('a').placeholder=q[1];$('er').textContent='';$('ch').replaceChildren(...q[2].map(c=>{const b=document.createElement('button');b.type='button';b.className='o';b.textContent=c;b.onclick=()=>{$('a').value=c;next()};return b}));$('a').focus()};
+const next=()=>{const v=$('a').value;if(!v.trim()){$('er').textContent='Type anything, or press one of the ones above.';return}const e=Q[qi][3](v);if(e){$('er').textContent=e;return}qi++;ask()};
+$('qf').onsubmit=e=>{e.preventDefault();next()};
+const FIRST=['Write down three problems you’ve already got past','Pick the one you’d still talk about in three months','Name two real people who have it right now','Ask one of them how they deal with it','Cut your idea down to one evening’s work','Make the worst version that still helps','Show it to one person and say nothing'];
+function finish(){const o=d||{};d={...o,...n,log:o.log||{},jobs:o.jobs?.length?o.jobs:[...FIRST]};keep();draw()}
+function draw(){const t=NOW(),today=iso(t),st=new Date(Math.max(num(t)*864e5,Date.UTC(Y,0,1)));$('ob').hidden=1;$('app').hidden=$('ft').hidden=0;$('dt').textContent=t.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+ let left=0,off=0,used=0,c=[];const first=new Date(Y,0,1),pad=(first.getDay()+6)%7;for(let i=0;i<pad;i++){const s=document.createElement('span');c.push(s)}
+ for(let x=new Date(Y,0,1);x.getFullYear()==Y;x.setDate(x.getDate()+1)){const i=iso(x),w=works(x),u=d.log[i];if(u)used+=u;if(i>=today){left+=w?d.h.w:d.h.f;if(!w)off++}const b=document.createElement('button');b.className=(w?'':'f')+(u?' u':'')+(i<today?' p':'')+(i==today?' n':'');b.title=b.ariaLabel=x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+(w?', shift':', off')+(u?', built':'');b.onclick=()=>{if(i>today)return;if(d.log[i])delete d.log[i];else d.log[i]=w?d.h.w||.5:d.h.f||.5;keep();draw()};c.push(b)}
+ $('g').replaceChildren(...c);$('mo').replaceChildren(...MO.map(m=>{const s=document.createElement('span');s.textContent=m;return s}));
+ $('h').textContent=Math.round(left).toLocaleString('en-GB');$('ht').textContent='hours left in 2027 that nobody’s paying you for.';const nd=Object.keys(d.log).length;$('yt').textContent=nd?`${Math.round(used*10)/10} ${used==1?'hour':'hours'} built so far, over ${nd} ${nd==1?'day':'days'}`:`${off} days off still to come`;
+ const w=works(t),h=w?d.h.w:d.h.f,lab=h?(h<1?Math.round(h*60)+' minutes':h+(h==1?' hour':' hours')):'Nothing';$('tn').textContent=w?(d.sh.e>d.sh.s?`Off at ${say(d.sh.e)}. ${lab} tonight`:`On at ${say(d.sh.s)}. ${lab} before that`):`Day off. ${lab} today`;
+ $('job').textContent=d.jobs[0]||'Nothing lined up. Add a job below.';$('go').hidden=$('dn').hidden=!d.jobs.length;
+ $('ls').replaceChildren(...d.jobs.slice(1).map((j,k)=>{const l=document.createElement('li'),b=document.createElement('button'),x=document.createElement('button');b.className='n';b.textContent=j;b.title='Do this one next';b.onclick=()=>{d.jobs.splice(k+1,1);d.jobs.unshift(j);keep();draw()};x.className='x';x.textContent='×';x.ariaLabel='Remove '+j;x.onclick=()=>{d.jobs.splice(k+1,1);keep();draw()};l.append(b,x);return l}))}
+const bank=h=>{const i=iso(NOW());d.log[i]=Math.round(((d.log[i]||0)+h)*100)/100;keep()};
+$('dn').onclick=()=>{if(!d.log[iso(NOW())])bank((works(NOW())?d.h.w:d.h.f)||.5);d.jobs.shift();keep();draw()};
+$('jf').onsubmit=e=>{e.preventDefault();const v=$('ji').value.trim();if(!v)return;d.jobs.push(v);$('ji').value='';keep();draw();$('ls').scrollTop=9999};
+let T=null;const tick=()=>{const s=Math.max(0,T.left-(T.on?(Date.now()-T.at)/1000:0));$('tt').textContent=Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');if(!s&&T.on)stop()};
+$('go').onclick=()=>{const h=(works(NOW())?d.h.w:d.h.f)||.5;T={tot:Math.min(h,1)*3600,left:Math.min(h,1)*3600,at:Date.now(),on:1};T.i=setInterval(tick,250);$('tj').textContent=d.jobs[0];$('tp').textContent='Pause';$('tm').hidden=0;tick();$('tp').focus()};
+$('tp').onclick=()=>{if(T.on)T.left-=(Date.now()-T.at)/1000;else T.at=Date.now();T.on=!T.on;$('tp').textContent=T.on?'Pause':'Carry on'};
+function stop(){const s=T.left-(T.on?(Date.now()-T.at)/1000:0);clearInterval(T.i);const h=(T.tot-Math.max(0,s))/3600;T=null;$('tm').hidden=1;if(h>=1/60)bank(h);draw();$('go').focus()}$('ts').onclick=stop;
+$('sv').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='clock-off-2027.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),4000)};$('op').onclick=()=>$('up').click();$('up').onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(!x.sh||!x.h||!Array.isArray(x.jobs)||!x.log)throw 0;if(confirm('Replace what’s here with that copy?')){d=x;keep();draw()}}catch{alert('That isn’t a Clock Off copy.')}e.target.value=''};
+$('re').onclick=()=>{n={goal:d.goal};qi=0;ask()};
+if(d&&d.sh&&d.h)draw();else{d=null;n={};ask()}
+</script></body></html>
