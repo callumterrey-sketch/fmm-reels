@@ -1,0 +1,67 @@
+{
+ "caption": "Same ship all the way through. I added one thing at a time: waves, rain, then the storm.\n\nComment REAL and I'll send you all 25 prompts. They're free.\n\n#ClaudeAI #gamedev #indiegame #aigames",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "AI gave me",
+    "*this"
+   ],
+   "clip": "storm",
+   "from": 0.5,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 2.0,
+   "t": [
+    "I asked for",
+    "real waves"
+   ],
+   "clip": "storm",
+   "from": 10.6,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 2.0,
+   "t": [
+    "Then",
+    "*rain"
+   ],
+   "clip": "storm",
+   "from": 19,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 3.8,
+   "t": [
+    "Then",
+    "*a storm"
+   ],
+   "clip": "storm",
+   "from": 27.2,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "Comment",
+    "*REAL"
+   ],
+   "max": 165,
+   "sub": "All 25 prompts, free",
+   "clip": "storm",
+   "from": 31.5,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  }
+ ]
+}

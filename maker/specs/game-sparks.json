@@ -1,0 +1,69 @@
+{
+ "caption": "Sparks make a hit feel heavy. Copy the prompt in the video, or take the full set.\n\nComment REAL and I'll send you all 25 prompts. They're free.\n\n#ClaudeAI #gamedev #indiegame #aigames",
+ "scenes": [
+  {
+   "d": 2.4,
+   "t": [
+    "Your crash",
+    "*needs sparks"
+   ],
+   "clip": "crash",
+   "from": 28.2,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 2.2,
+   "t": [
+    "Without"
+   ],
+   "max": 170,
+   "clip": "crash",
+   "from": 10.6,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 4.4,
+   "t": [
+    "Copy this"
+   ],
+   "max": 130,
+   "ask": "Add sparks where metal hits the wall. Start white-hot, cool to orange, fall in arcs.",
+   "clip": "crash",
+   "from": 11.6,
+   "sp": 0.5,
+   "panel": 1,
+   "top": 1030,
+   "h": 540
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "*With"
+   ],
+   "max": 170,
+   "clip": "crash",
+   "from": 17.3,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "Comment",
+    "*REAL"
+   ],
+   "max": 165,
+   "sub": "All 25 prompts, free",
+   "clip": "crash",
+   "from": 30.2,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  }
+ ]
+}

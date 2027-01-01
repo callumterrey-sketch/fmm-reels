@@ -1,0 +1,68 @@
+{
+ "caption": "Same plane, same sea. The sky came first, then the water, then the fight.\n\nComment REAL and I'll send you all 25 prompts. They're free.\n\n#ClaudeAI #gamedev #indiegame #aigames",
+ "scenes": [
+  {
+   "d": 2.2,
+   "t": [
+    "Looks like",
+    "*a toy"
+   ],
+   "clip": "plane",
+   "from": 1,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 4.2,
+   "t": [
+    "Start with the sky"
+   ],
+   "max": 120,
+   "ask": "Make the sky look like real atmosphere at sunset. Warm round the sun, then pink, then deep blue.",
+   "clip": "plane",
+   "from": 8.8,
+   "panel": 1,
+   "top": 1030,
+   "h": 540
+  },
+  {
+   "d": 2.4,
+   "t": [
+    "Then",
+    "*the sea"
+   ],
+   "clip": "plane",
+   "from": 16,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 3.6,
+   "t": [
+    "Then",
+    "*the fight"
+   ],
+   "clip": "plane",
+   "from": 30.6,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "Comment",
+    "*REAL"
+   ],
+   "max": 165,
+   "sub": "All 25 prompts, free",
+   "clip": "plane",
+   "from": 24.5,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  }
+ ]
+}

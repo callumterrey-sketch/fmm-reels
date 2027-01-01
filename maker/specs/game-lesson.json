@@ -1,0 +1,55 @@
+{
+ "caption": "This is the small game that comes with Make your first game with Claude. You play it, then change it, then make your own.\n\n12 short lessons, $15. You need a Claude account.\n\nComment GAME and I'll send you the page.\n\n#ClaudeAI #gamedev #indiegame #aigames",
+ "scenes": [
+  {
+   "d": 2.4,
+   "t": [
+    "Learn on a game",
+    "*that works"
+   ],
+   "clip": "k-flat",
+   "from": 0.5,
+   "panel": 1,
+   "top": 760,
+   "h": 850
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "Turn effects on",
+    "*one by one"
+   ],
+   "clip": "k-full",
+   "from": 1,
+   "panel": 1,
+   "top": 760,
+   "h": 850
+  },
+  {
+   "d": 3.0,
+   "t": [
+    "Change one number",
+    "*moon gravity"
+   ],
+   "clip": "k-moon",
+   "from": 1,
+   "panel": 1,
+   "top": 760,
+   "h": 850
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "Comment",
+    "*GAME"
+   ],
+   "max": 165,
+   "sub": "12 short lessons, $15. No coding needed.",
+   "clip": "k-castle",
+   "from": 0.3,
+   "panel": 1,
+   "top": 760,
+   "h": 850
+  }
+ ]
+}

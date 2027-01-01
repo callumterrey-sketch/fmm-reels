@@ -1,0 +1,68 @@
+{
+ "caption": "The first car squashes like jelly. The second one folds like metal. I added one prompt between them.\n\nComment REAL and I'll send you all 25 prompts. They're free.\n\n#ClaudeAI #gamedev #indiegame #aigames",
+ "scenes": [
+  {
+   "d": 2.6,
+   "t": [
+    "AI made my car",
+    "*out of jelly"
+   ],
+   "clip": "crash",
+   "from": 4.5,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 4.4,
+   "t": [
+    "I added this"
+   ],
+   "max": 120,
+   "ask": "Make the front fold like a real crumple zone. The bonnet buckles and the cabin keeps its shape.",
+   "clip": "crash",
+   "from": 5.2,
+   "panel": 1,
+   "top": 1030,
+   "h": 540
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "Now it’s",
+    "*metal"
+   ],
+   "clip": "crash",
+   "from": 8.2,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 2.6,
+   "t": [
+    "Then sparks",
+    "*and smoke"
+   ],
+   "clip": "crash",
+   "from": 28.2,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  },
+  {
+   "d": 2.8,
+   "t": [
+    "Comment",
+    "*REAL"
+   ],
+   "max": 165,
+   "sub": "All 25 prompts, free",
+   "clip": "crash",
+   "from": 34.3,
+   "panel": 1,
+   "top": 790,
+   "h": 740
+  }
+ ]
+}
